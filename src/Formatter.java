@@ -1,4 +1,8 @@
-package PACKAGE_NAME;
+public interface Formatter<T> {
 
-public interface formatter {
+    String format (T value);
+
+    default void print(T value){
+        System.out.println(format(value));
+    }
 }
